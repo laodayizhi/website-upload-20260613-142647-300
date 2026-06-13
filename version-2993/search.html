@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索片库 - 日韩热播</title>
+  <meta name="description" content="搜索日韩热播片库，按片名、类型、地区、年份和标签筛选电影与剧集。">
+  <meta name="keywords" content="免费日韩视频,日韩视频在线平台,免费韩剧,免费日剧,海量视频资源,免费在线观看,最新日韩剧集,免费电影,韩流综艺,日韩音乐MV">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./index.html" aria-label="日韩热播">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false">
+          <path d="M4 6.5C4 5.12 5.12 4 6.5 4h11C18.88 4 20 5.12 20 6.5v11c0 1.38-1.12 2.5-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-11Z"></path>
+          <path d="m10 8 6 4-6 4V8Z"></path>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>日韩热播</strong>
+        <span>高清免费片库</span>
+      </span>
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+      <a href="./index.html">首页</a>
+      <a href="./categories.html">分类</a>
+      <a href="./ranking.html">排行榜</a>
+      <a href="./search.html">搜索</a>
+    </nav>
+    <form class="header-search" action="./search.html" method="get" data-site-search-form>
+      <input type="search" name="q" placeholder="搜索片名、类型、地区" aria-label="搜索片名、类型、地区">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="menu-toggle" type="button" aria-label="打开菜单" data-menu-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" aria-label="移动端导航" data-mobile-nav>
+    <a href="./index.html">首页</a>
+    <a href="./categories.html">分类</a>
+    <a href="./ranking.html">排行榜</a>
+    <a href="./search.html">搜索</a>
+  </nav>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="./index.html">首页</a><span>/</span><span>搜索</span></div>
+      <h1>搜索与筛选</h1>
+      <p>输入片名、地区、年份、类型或标签，快速定位想看的内容。</p>
+      <div class="search-panel">
+        <div class="search-controls">
+          <input type="search" placeholder="输入片名、类型、地区或标签" data-search-input aria-label="搜索片库">
+          <select data-region-filter aria-label="地区筛选"><option value="">全部地区</option><option value="东南亚 (柬埔寨/老挝)">东南亚 (柬埔寨/老挝)</option><option value="中国">中国</option><option value="中国/韩国">中国/韩国</option><option value="中国内地">中国内地</option><option value="中国台湾">中国台湾</option><option value="中国大陆">中国大陆</option><option value="中国大陆 (合拍)">中国大陆 (合拍)</option><option value="中国大陆/中国台湾">中国大陆/中国台湾</option><option value="中国大陆/中国香港">中国大陆/中国香港</option><option value="中国大陆/台湾">中国大陆/台湾</option><option value="中国大陆/意大利">中国大陆/意大利</option><option value="中国大陆/西班牙">中国大陆/西班牙</option><option value="中国大陆/香港">中国大陆/香港</option><option value="中国大陆/马来西亚">中国大陆/马来西亚</option><option value="中国香港">中国香港</option><option value="中国香港,中国内地">中国香港,中国内地</option><option value="中国香港/中国大陆">中国香港/中国大陆</option><option value="中国香港/台湾">中国香港/台湾</option><option value="中国香港/新加坡">中国香港/新加坡</option><option value="中国香港/泰国">中国香港/泰国</option><option value="中国香港/韩国">中国香港/韩国</option><option value="丹麦">丹麦</option><option value="伊朗">伊朗</option><option value="伊朗/法国">伊朗/法国</option><option value="俄罗斯">俄罗斯</option><option value="俄罗斯/中国大陆">俄罗斯/中国大陆</option><option value="俄罗斯/德国">俄罗斯/德国</option><option value="冰岛">冰岛</option><option value="加拿大">加拿大</option><option value="加拿大,挪威">加拿大,挪威</option><option value="加拿大/挪威">加拿大/挪威</option><option value="加拿大/法国">加拿大/法国</option><option value="匈牙利">匈牙利</option><option value="南非">南非</option><option value="印度">印度</option><option value="印度尼西亚">印度尼西亚</option><option value="台湾">台湾</option><option value="土耳其/德国">土耳其/德国</option><option value="土耳其/法国">土耳其/法国</option><option value="土耳其/美国">土耳其/美国</option><option value="塞尔维亚">塞尔维亚</option><option value="墨西哥">墨西哥</option><option value="墨西哥/美国">墨西哥/美国</option><option value="墨西哥/西班牙">墨西哥/西班牙</option><option value="奥地利">奥地利</option><option value="奥地利,德国">奥地利,德国</option><option value="奥地利/中国大陆">奥地利/中国大陆</option><option value="奥地利/德国">奥地利/德国</option><option value="奥地利/法国">奥地利/法国</option><option value="尼泊尔/中国大陆">尼泊尔/中国大陆</option><option value="巴西">巴西</option><option value="希腊">希腊</option><option value="希腊/土耳其">希腊/土耳其</option><option value="希腊/英国">希腊/英国</option><option value="德国">德国</option><option value="德国/中国">德国/中国</option><option value="德国/中国大陆">德国/中国大陆</option><option value="德国/奥地利">德国/奥地利</option><option value="德国/波兰">德国/波兰</option><option value="德国/瑞士">德国/瑞士</option><option value="意大利">意大利</option><option value="意大利,法国">意大利,法国</option><option value="意大利/德国">意大利/德国</option><option value="意大利/法国">意大利/法国</option><option value="意大利/美国">意大利/美国</option><option value="意大利/英国">意大利/英国</option><option value="拉丁美洲">拉丁美洲</option><option value="挪威/法国">挪威/法国</option><option value="新加坡">新加坡</option><option value="日本">日本</option><option value="日本,法国">日本,法国</option><option value="日本/中国">日本/中国</option><option value="日本/中国大陆">日本/中国大陆</option><option value="日本/中国香港">日本/中国香港</option><option value="智利/德国">智利/德国</option><option value="柬埔寨/法国">柬埔寨/法国</option><option value="比利时/法国">比利时/法国</option><option value="法国">法国</option><option value="法国/加拿大">法国/加拿大</option><option value="法国/塞内加尔">法国/塞内加尔</option><option value="法国/墨西哥">法国/墨西哥</option><option value="法国/德国">法国/德国</option><option value="法国/意大利">法国/意大利</option><option value="法国/比利时">法国/比利时</option><option value="法国/瑞士">法国/瑞士</option><option value="法国/突尼斯">法国/突尼斯</option><option value="法国/美国">法国/美国</option><option value="法国/西德">法国/西德</option><option value="波兰">波兰</option><option value="波兰,德国">波兰,德国</option><option value="波兰/德国/乌克兰">波兰/德国/乌克兰</option><option value="波兰/英国">波兰/英国</option><option value="泰国">泰国</option><option value="澳大利亚">澳大利亚</option><option value="澳大利亚/美国">澳大利亚/美国</option><option value="爱尔兰">爱尔兰</option><option value="瑞典">瑞典</option><option value="瑞典/丹麦">瑞典/丹麦</option><option value="美国">美国</option><option value="美国,墨西哥">美国,墨西哥</option><option value="美国/中国大陆">美国/中国大陆</option><option value="美国/中国大陆(配音版)">美国/中国大陆(配音版)</option><option value="美国/加拿大">美国/加拿大</option><option value="美国/墨西哥">美国/墨西哥</option><option value="美国/希腊">美国/希腊</option><option value="美国/德国">美国/德国</option><option value="美国/法国">美国/法国</option><option value="美国/波兰">美国/波兰</option><option value="美国/澳大利亚">美国/澳大利亚</option><option value="美国/英国">美国/英国</option><option value="美国/阿联酋">美国/阿联酋</option><option value="芬兰">芬兰</option><option value="芬兰/冰岛">芬兰/冰岛</option><option value="芬兰/德国">芬兰/德国</option><option value="芬兰/挪威">芬兰/挪威</option><option value="英国">英国</option><option value="英国/加拿大">英国/加拿大</option><option value="英国/南非">英国/南非</option><option value="英国/卡塔尔">英国/卡塔尔</option><option value="英国/叙利亚">英国/叙利亚</option><option value="英国/德国">英国/德国</option><option value="英国/爱尔兰">英国/爱尔兰</option><option value="英国/美国">英国/美国</option><option value="英国/西班牙">英国/西班牙</option><option value="英国/香港">英国/香港</option><option value="菲律宾">菲律宾</option><option value="菲律宾/中国">菲律宾/中国</option><option value="葡萄牙/法国">葡萄牙/法国</option><option value="蒙古/中国大陆">蒙古/中国大陆</option><option value="西班牙">西班牙</option><option value="西班牙/加拿大">西班牙/加拿大</option><option value="阿富汗/美国">阿富汗/美国</option><option value="阿根廷">阿根廷</option><option value="阿根廷,西班牙">阿根廷,西班牙</option><option value="阿根廷/墨西哥">阿根廷/墨西哥</option><option value="韩国">韩国</option><option value="韩国/美国">韩国/美国</option><option value="香港">香港</option><option value="香港/中国大陆">香港/中国大陆</option><option value="马来西亚">马来西亚</option></select>
+          <select data-type-filter aria-label="类型筛选"><option value="">全部类型</option><option value="TV 剧集">TV 剧集</option><option value="TV 动画">TV 动画</option><option value="TV剧集">TV剧集</option><option value="专场">专场</option><option value="剧集">剧集</option><option value="剧集 (限定)">剧集 (限定)</option><option value="剧集/动画">剧集/动画</option><option value="剧集/流媒体">剧集/流媒体</option><option value="剧集/特别篇">剧集/特别篇</option><option value="动漫">动漫</option><option value="动画">动画</option><option value="动画/季播">动画/季播</option><option value="动画剧集">动画剧集</option><option value="动画电影">动画电影</option><option value="动画短片">动画短片</option><option value="电影">电影</option><option value="电影 喜剧">电影 喜剧</option><option value="电影 宗教悬疑">电影 宗教悬疑</option><option value="电影(脱口秀特辑)">电影(脱口秀特辑)</option><option value="电影/公路">电影/公路</option><option value="电影/剧场版">电影/剧场版</option><option value="电影/动画">电影/动画</option><option value="电影/动画真人结合">电影/动画真人结合</option><option value="电影/纪录">电影/纪录</option><option value="电影/艺术片">电影/艺术片</option><option value="电影/黑色喜剧">电影/黑色喜剧</option><option value="电视剧">电视剧</option><option value="电视剧 (10集)">电视剧 (10集)</option><option value="电视剧/动画">电视剧/动画</option><option value="电视剧/第一季">电视剧/第一季</option><option value="电视剧/网剧">电视剧/网剧</option><option value="真人秀">真人秀</option><option value="短剧">短剧</option><option value="短片/电影">短片/电影</option><option value="纪录片">纪录片</option><option value="综艺">综艺</option><option value="综艺(真人秀)">综艺(真人秀)</option><option value="综艺/剧集">综艺/剧集</option><option value="综艺/电影">综艺/电影</option><option value="综艺/真人秀">综艺/真人秀</option><option value="综艺/纪录片">综艺/纪录片</option><option value="综艺/脱口秀">综艺/脱口秀</option><option value="综艺/谈话">综艺/谈话</option><option value="综艺特别节目">综艺特别节目</option><option value="网剧">网剧</option><option value="网络剧">网络剧</option><option value="网络剧/短剧">网络剧/短剧</option><option value="网络电影">网络电影</option></select>
+          <select data-year-filter aria-label="年份筛选"><option value="">全部年份</option><option value="2031">2031</option><option value="2029">2029</option><option value="2028">2028</option><option value="2027">2027</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option><option value="2009">2009</option><option value="2008">2008</option><option value="2007">2007</option><option value="2006">2006</option><option value="2005">2005</option><option value="2004">2004</option><option value="2003">2003</option><option value="2002">2002</option><option value="2001">2001</option><option value="2000">2000</option><option value="1999">1999</option><option value="1998">1998</option><option value="1997">1997</option><option value="1996">1996</option><option value="1995">1995</option><option value="1994">1994</option><option value="1993">1993</option><option value="1992">1992</option><option value="1991">1991</option><option value="1990">1990</option><option value="1989">1989</option><option value="1988">1988</option><option value="1987">1987</option><option value="1986">1986</option><option value="1985">1985</option><option value="1984">1984</option><option value="1983">1983</option><option value="1982">1982</option><option value="1981">1981</option><option value="1980">1980</option><option value="1978">1978</option><option value="1977">1977</option><option value="1976">1976</option><option value="1975">1975</option><option value="1974">1974</option><option value="1973">1973</option><option value="1972">1972</option><option value="1969">1969</option><option value="1968">1968</option><option value="1967">1967</option><option value="1963">1963</option><option value="1961">1961</option><option value="1960">1960</option><option value="1959">1959</option><option value="1957">1957</option><option value="1956">1956</option><option value="1955">1955</option><option value="1954">1954</option><option value="1948">1948</option><option value="1947">1947</option><option value="1946">1946</option><option value="1945">1945</option><option value="1936">1936</option><option value="1931">1931</option></select>
+        </div>
+        <p class="search-result-title" data-search-label>推荐内容</p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="movie-grid dense" data-search-results><article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0049.html" aria-label="观看 王先生光临">
+    <img src="./49.jpg" alt="王先生光临" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>喜剧,剧情,黑色幽默</span>
+      <span>2025</span>
+    </div>
+    <h3><a href="./movies/movie-0049.html">王先生光临</a></h3>
+    <p>一个物业电工被错认成神秘大领导,整栋写字楼因此陷入集体癫狂。</p>
+    <div class="tag-row"><span>小人物</span><span>乌龙</span><span>身份错位</span><span>拆迁</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0050.html" aria-label="观看 重庆谍战">
+    <img src="./50.jpg" alt="重庆谍战" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>谍战/悬疑</span>
+      <span>2024</span>
+    </div>
+    <h3><a href="./movies/movie-0050.html">重庆谍战</a></h3>
+    <p>1944年的重庆,一名日本女间谍同时为三股势力卖命,而她自己也不知道自己到底是谁。</p>
+    <div class="tag-row"><span>民国</span><span>重庆</span><span>双面间谍</span><span>密码战</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0051.html" aria-label="观看 人民公敌第三集">
+    <img src="./51.jpg" alt="人民公敌第三集" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>政治,犯罪</span>
+      <span>2023</span>
+    </div>
+    <h3><a href="./movies/movie-0051.html">人民公敌第三集</a></h3>
+    <p>被停职的暴力检察官为了扳倒操纵总统的影子会长,主动入狱成为阶下囚。</p>
+    <div class="tag-row"><span>检察官</span><span>政商勾结</span><span>爽剧</span><span>体制内反抗</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0052.html" aria-label="观看 8英里">
+    <img src="./52.jpg" alt="8英里" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>音乐</span>
+      <span>2024</span>
+    </div>
+    <h3><a href="./movies/movie-0052.html">8英里</a></h3>
+    <p>底特律一位患有严重口吃的白人清洁工,每晚在8英里路的地下酒吧,用笔写出最流畅的攻击性歌词。</p>
+    <div class="tag-row"><span>嘻哈</span><span>底层</span><span>励志</span><span>即兴对决</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0053.html" aria-label="观看 鬼哭狼嚎2">
+    <img src="./53.jpg" alt="鬼哭狼嚎2" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>恐怖,惊悚</span>
+      <span>2007</span>
+    </div>
+    <h3><a href="./movies/movie-0053.html">鬼哭狼嚎2</a></h3>
+    <p>第一部惨案十年后,一群不信邪的网红主播进入鬼屋直播,唤醒了沉睡的恶灵。</p>
+    <div class="tag-row"><span>鬼屋</span><span>续集</span><span>灵异现象</span><span>心理恐惧</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0054.html" aria-label="观看 骗局">
+    <img src="./54.jpg" alt="骗局" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>剧情/犯罪</span>
+      <span>2024</span>
+    </div>
+    <h3><a href="./movies/movie-0054.html">骗局</a></h3>
+    <p>一名落魄魔术师联手女黑客,对华尔街黑心基金展开了一场天衣无缝的复仇骗局。</p>
+    <div class="tag-row"><span>高智商犯罪</span><span>多重反转</span><span>金融诈骗</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0055.html" aria-label="观看 风驰赛车手">
+    <img src="./55.jpg" alt="风驰赛车手" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>动作/运动/剧情</span>
+      <span>2023</span>
+    </div>
+    <h3><a href="./movies/movie-0055.html">风驰赛车手</a></h3>
+    <p>天才赛车手因事故瘫痪,他的双胞胎弟弟伪装成他,进入仇家车队夺取冠军。</p>
+    <div class="tag-row"><span>热血</span><span>赛车</span><span>兄弟情</span><span>复仇</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0056.html" aria-label="观看 布考斯基">
+    <img src="./56.jpg" alt="布考斯基" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>传记,剧情</span>
+      <span>2011</span>
+    </div>
+    <h3><a href="./movies/movie-0056.html">布考斯基</a></h3>
+    <p>落魄作家在洛杉矶廉价旅馆里喝酒、打字、睡女人,十年后成了“贫民窟的桂冠诗人”。</p>
+    <div class="tag-row"><span>作家</span><span>酒鬼</span><span>底层</span><span>洛杉矶</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0057.html" aria-label="观看 走路新郎哥粤语">
+    <img src="./57.jpg" alt="走路新郎哥粤语" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>喜剧爱情</span>
+      <span>1992</span>
+    </div>
+    <h3><a href="./movies/movie-0057.html">走路新郎哥粤语</a></h3>
+    <p>新郎婚礼前被下“不能坐车”的诅咒,只能从旺角走到香港岛娶妻。</p>
+    <div class="tag-row"><span>经典TVB</span><span>市井</span><span>步行</span><span>欢喜冤家</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0058.html" aria-label="观看 完全家族">
+    <img src="./58.jpg" alt="完全家族" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>剧情,家庭,悬疑</span>
+      <span>2021</span>
+    </div>
+    <h3><a href="./movies/movie-0058.html">完全家族</a></h3>
+    <p>一个出租“家人”的公司,接到了一单特殊的订单:为一只猫组建一个家族。</p>
+    <div class="tag-row"><span>无血缘家庭</span><span>共生关系</span><span>伦理边缘</span><span>社会讽刺</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0059.html" aria-label="观看 致命档案">
+    <img src="./59.jpg" alt="致命档案" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>悬疑、惊悚、剧情</span>
+      <span>2024</span>
+    </div>
+    <h3><a href="./movies/movie-0059.html">致命档案</a></h3>
+    <p>冷战时期,一个档案管理员在整理MI5的废弃文件时,发现了一份标注“永不开启”的档案,里面记录着现任局长的叛国证据。</p>
+    <div class="tag-row"><span>冷战</span><span>间谍</span><span>档案</span><span>真相</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="movie-cover" href="./movies/movie-0060.html" aria-label="观看 血色附身">
+    <img src="./60.jpg" alt="血色附身" loading="lazy">
+    <span class="cover-gradient"></span>
+    <span class="play-badge">立即观看</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-meta">
+      <span>恐怖/科幻</span>
+      <span>2029</span>
+    </div>
+    <h3><a href="./movies/movie-0060.html">血色附身</a></h3>
+    <p>一种能改写DNA的远古病毒苏醒,感染者会被寄生虫操控大脑,变成“血色空壳”。</p>
+    <div class="tag-row"><span>纳米病毒</span><span>意识寄生</span><span>人体变异</span></div>
+  </div>
+</article></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a class="brand footer-brand" href="./index.html">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false">
+          <path d="M4 6.5C4 5.12 5.12 4 6.5 4h11C18.88 4 20 5.12 20 6.5v11c0 1.38-1.12 2.5-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-11Z"></path>
+          <path d="m10 8 6 4-6 4V8Z"></path>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>日韩热播</strong>
+        <span>精彩不断</span>
+      </span>
+    </a>
+    <div class="footer-links">
+      <a href="./index.html">首页</a>
+      <a href="./categories.html">分类</a>
+      <a href="./ranking.html">排行榜</a>
+      <a href="./search.html">搜索</a>
+    </div>
+  </div>
+</footer>
+  <script src="./assets/js/search-index.js"></script>
+  <script type="module" src="./assets/js/site.js"></script>
+  <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
